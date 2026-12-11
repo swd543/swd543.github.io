@@ -126,6 +126,12 @@ a {
   text-decoration: none;
 }
 
+.inlineLink {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Stack everything on narrow screens */
 @media (max-width: 800px) {
   .row {
