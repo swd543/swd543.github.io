@@ -1,35 +1,156 @@
 .App {
-  /* text-align: center; */
   backdrop-filter: blur(10px);
   min-height: 80vh;
   padding: 8px;
 }
 
-.logo {
-  animation: logo-spin infinite 20s linear;
-  height: 40vmin;
-  pointer-events: none;
-}
-
 .header {
-  background-color: #282c34EE;
+  background-color: #282c34ee;
   min-height: 20vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
 }
 
-.fa {
-  padding: 20px;
-  text-align: center;
-  margin: 5px 2px;
-  font-size: 30px;
-  width: 50px;
+.tagline {
+  white-space: pre-wrap;
+  margin: 0;
 }
 
-a{
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px 12px;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.centered {
+  text-align: center;
+  padding: 12px;
+}
+
+.text {
+  width: 36vw;
+  min-width: 280px;
+  margin: 0;
+}
+
+.body {
+  max-width: 70ch;
+  margin: 8px auto;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 8px 12px 24px;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, CanvasText, transparent 80%);
+  color: inherit;
+  text-align: left;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, CanvasText, transparent 50%);
+}
+
+.projectCard h3 {
+  margin: 0 0 6px;
+}
+
+.projectCard p {
+  margin: 0;
+  font-size: 0.9em;
+}
+
+.portrait {
+  width: 30vw;
+  min-width: 220px;
+  max-width: 420px;
+}
+
+.demo {
+  width: 40vw;
+  min-width: 280px;
+  max-width: 560px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 16px 0;
+}
+
+.social {
+  display: flex;
+  gap: 16px;
+}
+
+.social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 8px;
+  color: inherit;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.social a:hover {
+  background-color: color-mix(in srgb, CanvasText, transparent 88%);
+  transform: translateY(-2px);
+}
+
+a {
   text-decoration: none;
+}
+
+/* Stack everything on narrow screens */
+@media (max-width: 800px) {
+  .row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .reverseOnMobile {
+    flex-direction: column-reverse;
+  }
+
+  .text {
+    width: auto;
+    max-width: 90vw;
+  }
+
+  .portrait {
+    width: 70vw;
+  }
+
+  .demo {
+    width: 90vw;
+  }
+
+  .projectCard {
+    width: min(85vw, 340px);
+  }
 }
