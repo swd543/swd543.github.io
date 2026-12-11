@@ -38,6 +38,11 @@ const otherSites = [
     title: 'Browser tools',
     blurb: 'Guitar tuner, JSON/YAML formatter, regex checker, JWT decoder and more — everything runs on your device.',
   },
+  {
+    href: 'https://events.auranscape.co.uk/',
+    title: 'Aura & Scape',
+    blurb: 'Luxury event planning, decor and experiences in Edinburgh — weddings, private celebrations and corporate events.',
+  },
 ];
 
 // Inline SVG icons (no third-party CDN, no giant icon font)
